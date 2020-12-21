@@ -1,5 +1,5 @@
 Opća pitanja
-Q: Ko su planirani korisnici Vaše aplikacije? Da li postoji neka preferirana grupa po dobi, spolu ili drugim karakteristikama?
+Q: Ko su planirani korisnici Vaše aplikacije? Da li postoji neka preferirana grupa po dobi, spolu ili drugim karakteristikama? /br
 Q: Da li treba omogućiti Online kupovinu karata?
 Q: Ukoliko je odgovor na prethodno pitanje da, da li pri kupovini karata kupci trebaju imati uvid u slobodna i zauzeta mjesta?
 Q: Ako želite da se omogući Online kupovina karata, koje sve mogućnosti plaćanja treba ponuditi kupcima?
