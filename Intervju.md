@@ -1,4 +1,4 @@
-**Opća pitanja**
+* **Opća pitanja**
 * Q: Ko su planirani korisnici Vaše aplikacije? Da li postoji neka preferirana grupa po dobi, spolu ili drugim karakteristikama?
 * Q: Da li treba omogućiti Online kupovinu karata?
 * Q: Ukoliko je odgovor na prethodno pitanje da, da li pri kupovini karata kupci trebaju imati uvid u slobodna i zauzeta mjesta?
@@ -9,7 +9,7 @@
 * Q: Da li želite da aplikacija sadrži linkove na stranice kina na društvenim mrežama (poput Instagrama, Facebooka i slično)?
 * Q: Da li biste željeli da se uvede mogućnost registracije?
 * Q: Da li je registracija obavezna za korištenje aplikacije? Odnosno, da li korisnik mora biti registrovan da bi rezervisao termin?
-**Izgled stranice**
+* **Izgled stranice**
 * Q: Imate li preferirani izgled pozadine? Da li biste željeli da ona bude jednobojna, u više boja, ili biste željeli da u pozadini bude slika (recimo, naslovnica popularnog filma kojeg trenutno prikazujete)? Da li imate neku drugu preferenciju po pitanju pozadine?
 * Q: Da li želite da stranica ima meni (što se toplo preporučuje radi lakšeg snalaženja korisnika)? 
 * Q: Ako želite da stranica ima meni, da li želite da taj meni bude smješten na vrhu ekrana, gdje su opcije poredane vodoravno jedna do druge, ili pak lijevo, gdje su opcije poredane jedna ispod druge? Imate li neku drugu preferenciju vezanu za položaj menija?
@@ -21,7 +21,7 @@
 * Q: Da li biste na početnoj stranici (i na svim ostalim ukoliko želite) htjeli da se prikažu Vaši sponzori?
 * Q: Ako želite prikaz sponzora, koje sponzore biste voljeli da budu prikazani?
 * Q: Da li želite da se klikom na logotip sponzora može doći do web stranice sponzora?
-**Stavke menija**
+* **Stavke menija**
 * Q: Da li želite da aplikacija ima welcome screen? 
 * Q: Ukoliko ne želite welcome screen, da li biste željeli da se po ulasku na stranicu, odnosno na naslovnoj stranici, po defaultu prikaže lista filmova koji se trenutno prikazuju, ili biste željeli posebnu stavku za to?
 * Q: Da li biste željeli da postoji stavka koja prikazuje filmove u najavi? 
@@ -37,7 +37,7 @@
 * Q: Ako je odgovor na prethodno pitanje da, koje su to mogućnosti?
 * Q: Da li biste željeli da postoji stavka u kojoj se nalaze informacije o lokaciji i kontaktu?
 * Q: Da li biste željeli da postoji stavka s FAQ (često postavljanim pitanjima)?
-**Tehnički detalji**
+* **Tehnički detalji**
 * Q: Ako biste željeli uvesti mogućnost registracije, koje sve informacije korisnik mora dati da bi se uspješno registrovao?
 * Q: Da li biste za registraciju željeli da korisnici mogu unijeti i neke neobavezne podatke? Ako da, koje?
 * Q: Da li biste željeli da postoji donja dobna granica za registraciju?
