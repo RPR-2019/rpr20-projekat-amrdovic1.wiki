@@ -9,6 +9,7 @@
 * Q: Da li biste željeli da Vaša aplikacija sadrži linkove na neke korisne stranice o filmovima (recimo, IMDb)?
 * Q: Da li biste željeli da se informacije, pored našeg, mogu prikazati i na engleskom jeziku?
 * Q: Da li želite da aplikacija sadrži linkove na stranice kina na društvenim mrežama (poput Instagrama, Facebooka i slično)?
+
 **Izgled stranice**
 * Q: Da li na početnoj stranici (i na svim ostalim ukoliko želite) treba na vidljivom mjestu stajati logotip ili drugi prepoznatljiv simbol za kino?
 * Q: Imate li preferirani izgled pozadine? Da li biste željeli da ona bude jednobojna, u više boja, ili biste željeli da u pozadini bude slika (recimo, naslovnica popularnog filma kojeg trenutno prikazujete)? Da li imate neku drugu preferenciju po pitanju pozadine?
