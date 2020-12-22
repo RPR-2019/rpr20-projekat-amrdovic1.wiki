@@ -23,6 +23,7 @@
 * Q: Ako želite prikaz sponzora, koje sponzore biste voljeli da budu prikazani?
 * Q: Da li želite da se klikom na logotip sponzora može doći do web stranice sponzora?
 * Q: Da li biste željeli da korisnici mogu vidjeti informacije o broju projekcija dnevno/sedmično/mjesečno, te gdje biste voljeli da te informacije budu dostupne u slučaju da to želite?
+
 **Stavke menija**
 * Q: Da li želite da aplikacija ima pozdravni ekran? 
 * Q: Ukoliko ne želite pozdravni ekran, da li biste željeli da se po ulasku na stranicu, odnosno na naslovnoj stranici, odmah prikaže lista filmova koji se trenutno prikazuju, ili biste željeli posebnu stavku za to?
@@ -39,6 +40,7 @@
 * Q: Ako je odgovor na prethodno pitanje da, koje su to mogućnosti?
 * Q: Da li biste željeli da postoji stavka u kojoj se nalaze informacije o radnom vremenu blagajne, lokaciji i kontaktu?
 * Q: Da li biste željeli da postoji stavka s FAQ (često postavljanim pitanjima)?
+
 **Tehnički detalji**
 * Q: Ako biste željeli uvesti mogućnost registracije, koje sve informacije korisnik mora dati da bi se uspješno registrovao?
 * Q: Da li biste za registraciju željeli da korisnici mogu unijeti i neke neobavezne podatke? Ako da, koje?
