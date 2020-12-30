@@ -65,14 +65,14 @@
 9. Aplikacija treba biti prilagođena i za engleski i za b/h/s jezik.
 10. Da. 
 
-**Odgovori na pitanja o izgledu stranice** </br>
-Većinu odluka oko izgleda aplikacije ostavljam Vama na izbor. Samim tim ću odgovoriti samo na određena pitanja.
+**Odgovori na pitanja o izgledu stranice** 
+  (Većinu odluka oko izgleda aplikacije ostavljam Vama na izbor. Samim tim ću odgovoriti samo na određena pitanja.)
 3. Stranica treba imati meni.
 6. Da.
 12. Poželjno je imati prikaz broja projekcija. To možete prikaziti klikom na button ( ili šta god već izaberete) za informacije o određenom filmu. Tako će korisnik sve potrebne informacije imati na jednom mjestu. Osim toga, dodajte negdje i informaciju o cijeni karte za određeni film. 
 
 **Odgovori na pitanja o stavkama menija**
-Kao i u prethodnoj sekciji, odgovorit ću samo na određena pitanja.
+  (Kao i u prethodnoj sekciji, odgovorit ću samo na određena pitanja.)
 1. Da.
 3. Da.
 4. Možete najaviti film 7 dana prije njegove prve projekcije. 
