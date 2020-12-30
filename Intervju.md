@@ -67,6 +67,7 @@
 
 **Odgovori na pitanja o izgledu stranice** 
   (Većinu odluka oko izgleda aplikacije ostavljam Vama na izbor. Samim tim ću odgovoriti samo na određena pitanja.)
+
 3. Stranica treba imati meni.
 6. Da.
 12. Poželjno je imati prikaz broja projekcija. To možete prikaziti klikom na button ( ili šta god već izaberete) za informacije o određenom filmu. Tako će korisnik sve potrebne informacije imati na jednom mjestu. Osim toga, dodajte negdje i informaciju o cijeni karte za određeni film. 
