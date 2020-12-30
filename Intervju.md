@@ -65,7 +65,7 @@
 9. Aplikacija treba biti prilagođena i za engleski i za b/h/s jezik.
 10. Da. 
 
-**Odgovori na pitanja o izgledu stranice**
+**Odgovori na pitanja o izgledu stranice** </br>
 Većinu odluka oko izgleda aplikacije ostavljam Vama na izbor. Samim tim ću odgovoriti samo na određena pitanja.
 3. Stranica treba imati meni.
 6. Da.
