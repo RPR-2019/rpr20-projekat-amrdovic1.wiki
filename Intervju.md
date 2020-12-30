@@ -52,3 +52,49 @@
 8. Da li biste željeli da bude omogućeno da se ekran smanjuje po volji?
 9. Da li biste željeli da ipak postoji neko ograničenje na to koliko treba smanjiti ekran, recimo, da još uvijek možete vidjeti sve informacije koje biste vidjeli kada je ekran preko cijelog prozora?
 10. Da li želite da za listu filmova imate klizač pomoću kojeg se korisnik može kretati naviše/naniže, ili je dovoljno da se isto radi mišem?
+
+**Odgovori na opća pitanja**
+1. Planirani korisnici aplikacije su administrator i posjetioci kina. 
+2. Potrebno je omogućiti online rezervaciju i kupovinu karata.
+3. Korisnici trebaju imati uvid u slobodna mjesta prilikom rezervacije karata.
+4. Omogućite korisnicima plaćanje prilikom preuzimanja karata. Zbog mogućih poteškoća prilikom plaćanja karata online putem kreditne kartice i sl., predlažem da uvedete Kino Karticu, čije kredite korisnik dopunjava tako što posjeti Kino, te mu administrator na osnovu uplaćenog iznosa (odnos uplaćenog iznosa i kredita na Kino Katici odaberite sami) dopuni kredite na njegovoj Kino Kartici. Na početku, svaki registrovani korisnik ima ili 0 kredita ili ima dodajte određeni broj kredita u znak zahvalnosti za korištenje vaše aplikacije. 
+5. Potrebno je omogućiti registraciju.
+6. Registracija je obavezna za kupovinu i rezervaciju karte.
+7. Film treba da ima informaciju o : nazivu, trajanju, glavnim glumcima, režiseru, žanru, te po mogućnosti dodajte poster filma. Osim toga možete dodati i informaciju da li je film 3D, 4DX isl.  
+8. Nakon što korisnik uđe u formu za informacije o filmu, možete mu ili ponuditi link imdb, ili youtube link za trailer ili po mogućnosti dodati prikaz trailera direktno u aplikaciji. 
+9. Aplikacija treba biti prilagođena i za engleski i za b/h/s jezik.
+10. Da. 
+
+**Odgovori na pitanja o izgledu stranice**
+Većinu odluka oko izgleda aplikacije ostavljam Vama na izbor. Samim tim ću odgovoriti samo na određena pitanja.
+3. Stranica treba imati meni.
+6. Da.
+12. Poželjno je imati prikaz broja projekcija. To možete prikaziti klikom na button ( ili šta god već izaberete) za informacije o određenom filmu. Tako će korisnik sve potrebne informacije imati na jednom mjestu. Osim toga, dodajte negdje i informaciju o cijeni karte za određeni film. 
+
+**Odgovori na pitanja o stavkama menija**
+Kao i u prethodnoj sekciji, odgovorit ću samo na određena pitanja.
+1. Da.
+3. Da.
+4. Možete najaviti film 7 dana prije njegove prve projekcije. 
+5. Poželjno je prikazati informacije o salama, broju sjedišta u svakoj od sala, eventualna VIP sjedišta i sl.
+6. Omogućite prikaz informacija o kinu po želji.
+7. Odgovor na ovo pitanje imate u prvoj sekciji u 7. odgovoru.
+8. Da.
+9. Da. Po mogućnosti i slike hrane i pića.
+10. Da.
+11. Neka to bude ponuda za organizaciju rođendana. Ukoliko želite, osjećajte se slobodnim da dodate još neke ponude, sa prikazom njihovih cijena, broj osoba, sale za odgovarajuću ponudu itd. 
+12. Omogućite da svaka 10. online kupovina karte korištenjem našeg sistema bude besplatna. 
+14. Dodajte negdje informacije o radnom vremenu, lokaciji i kontaktu. 
+15. Da.
+
+**Odgovori na pitanja o tehničkim detaljima**
+1. Korisnik prilikom regitracije treba unijeti ime, prezime, username, password, email i broj telefona.
+2. Nisu potrebni dodatni podaci prilikom kreiranja računa. 
+3. Donja dobna granica neka bude 15 godina. 
+4. Da.
+5. Potrebno je validirati lozinku. Lozinka treba imati najmanje 8 karaktera, od kojih barem jedan treba biti veliko slovo, barem jedan treba biti specijalan znak i barem jedan karakter treba biti numeričkog tipa. 
+6. Možete dodati broj posjetilaca od početka rada vaše aplikacije. 
+7. Omogućite search filmova po nazivu ili žanru. 
+8. Da.
+9. Da.
+10. Ovo ostavljam Vama na izbor. 
